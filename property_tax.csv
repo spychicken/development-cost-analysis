@@ -1,0 +1,99 @@
+City,State,effective_tax_rate
+Alhambra,California,0.0175
+Anaheim,California,0.0113
+Bakersfield,California,0.01164
+Berkeley,California,0.01232
+Eureka,California,0.01084
+Fresno,California,0.01291
+Inglewood,California,0.01281
+Long Beach,California,0.01269
+Los Angeles,California,0.01187
+Marysville,California,0.01097
+Modesto,California,0.01169
+Mojave,California,0.01012
+Oakland,California,0.01278
+Oxnard,California,0.01211
+Palm Springs,California,0.01221
+Palo Alto,California,0.01601
+Pasadena,California,0.01901
+Redding,California,0.01091
+Richmond,California,0.0131
+Riverside,California,0.0118
+Sacramento,California,0.01145
+Salinas,California,0.01145
+San Bernardino,California,0.01195
+San Diego,California,0.01251
+San Francisco,California,0.01183
+San Jose,California,0.01275
+San Luis Obispo,California,0.01095
+San Mateo,California,0.0115
+San Rafael,California,0.01207
+Santa Ana,California,0.0115
+Santa Barbara,California,0.01095
+Santa Cruz,California,0.01165
+Santa Rosa,California,0.01175
+Stockton,California,0.012
+Susanville,California,0.0106
+Vallejo,California,0.0124
+Van Nuys,California,0.01185
+Daytona Beach,Florida,0.018
+Fort Lauderdale,Florida,0.01847
+Fort Myers,Florida,0.01635
+Gainesville,Florida,0.02188
+Jacksonville,Florida,0.0165
+Lakeland,Florida,0.01776
+Melbourne,Florida,0.01783
+Miami,Florida,0.01739
+Orlando,Florida,0.01809
+Panama City,Florida,0.01579
+Pensacola,Florida,0.01696
+Sarasota,Florida,0.01488
+St. Petersburg,Florida,0.01992
+Tallahassee,Florida,0.0186
+Tampa,Florida,0.0184
+West Palm Beach,Florida,0.02017
+Boston,Massachusetts,0.01015
+Brockton,Massachusetts,0.01163
+Buzzards Bay,Massachusetts,0.0082
+Fitchburg,Massachusetts,0.01329
+Framingham,Massachusetts,0.01183
+Greenfield,Massachusetts,0.01864
+Hyannis,Massachusetts,0.0092
+Lawrence,Massachusetts,0.00864
+Lowell,Massachusetts,0.01135
+New Bedford,Massachusetts,0.01095
+Pittsfield,Massachusetts,0.0175
+Springfield,Massachusetts,0.01523
+Worcester,Massachusetts,0.01287
+Albany,New York,0.0355
+Binghamton,New York,0.0415
+Bronx,New York,0.02488
+Brooklyn,New York,0.02488
+Buffalo,New York,0.0117
+Elmira,New York,0.043
+Far Rockaway,New York,0.0559
+Flushing,New York,0.0559
+Glens Falls,New York,0.0255
+Hicksville,New York,0.0265
+Jamaica,New York,0.0559
+Jamestown,New York,0.0425
+Kingston,New York,0.0295
+Long Island City,New York,0.0559
+Monticello,New York,0.0365
+Mount Vernon,New York,0.0275
+New Rochelle,New York,0.0245
+New York,New York,0.02488
+Niagara Falls,New York,0.042
+Plattsburgh,New York,0.0265
+Poughkeepsie,New York,0.031
+Queens,New York,0.02488
+Riverhead,New York,0.0175
+Rochester,New York,0.0385
+Schenectady,New York,0.036
+Staten Island,New York,0.02488
+Suffern,New York,0.0295
+Syracuse,New York,0.0275
+Utica,New York,0.035
+Watertown,New York,0.0235
+White Plains,New York,0.0215
+Yonkers,New York,0.0235

@@ -1,0 +1,99 @@
+city,state,insurance_cost,state_average_insurance_cost
+Alhambra,California,,68.39
+Anaheim,California,79.51,68.39
+Bakersfield,California,49.04,68.39
+Berkeley,California,,68.39
+Eureka,California,,68.39
+Fresno,California,69.39,68.39
+Inglewood,California,,68.39
+Long Beach,California,79.51,68.39
+Los Angeles,California,79.51,68.39
+Marysville,California,,68.39
+Modesto,California,,68.39
+Mojave,California,,68.39
+Oakland,California,108.07,68.39
+Oxnard,California,67.72,68.39
+Palm Springs,California,,68.39
+Palo Alto,California,,68.39
+Pasadena,California,,68.39
+Redding,California,,68.39
+Richmond,California,,68.39
+Riverside,California,53.3,68.39
+Sacramento,California,59.09,68.39
+Salinas,California,,68.39
+San Bernardino,California,53.3,68.39
+San Diego,California,65.68,68.39
+San Francisco,California,108.07,68.39
+San Jose,California,86.87,68.39
+San Luis Obispo,California,,68.39
+San Mateo,California,,68.39
+San Rafael,California,,68.39
+Santa Ana,California,,68.39
+Santa Barbara,California,66.89,68.39
+Santa Cruz,California,,68.39
+Santa Rosa,California,61.86,68.39
+Stockton,California,44.15,68.39
+Susanville,California,,68.39
+Vallejo,California,,68.39
+Van Nuys,California,,68.39
+Daytona Beach,Florida,93.22,101.06
+Fort Lauderdale,Florida,181.21,101.06
+Fort Myers,Florida,,101.06
+Gainesville,Florida,60.77,101.06
+Jacksonville,Florida,121.79,101.06
+Lakeland,Florida,83.08,101.06
+Melbourne,Florida,,101.06
+Miami,Florida,181.21,101.06
+Orlando,Florida,95.19,101.06
+Panama City,Florida,,101.06
+Pensacola,Florida,94.56,101.06
+Sarasota,Florida,,101.06
+St. Petersburg,Florida,114.6,101.06
+Tallahassee,Florida,65.16,101.06
+Tampa,Florida,114.6,101.06
+West Palm Beach,Florida,181.21,101.06
+Boston,Massachusetts,70.68,69.12
+Brockton,Massachusetts,,69.12
+Buzzards Bay,Massachusetts,,69.12
+Fitchburg,Massachusetts,,69.12
+Framingham,Massachusetts,,69.12
+Greenfield,Massachusetts,,69.12
+Hyannis,Massachusetts,,69.12
+Lawrence,Massachusetts,,69.12
+Lowell,Massachusetts,,69.12
+New Bedford,Massachusetts,,69.12
+Pittsfield,Massachusetts,,69.12
+Springfield,Massachusetts,,69.12
+Worcester,Massachusetts,,69.12
+Albany,New York,58.17,66.56
+Binghamton,New York,,66.56
+Bronx,New York,,66.56
+Brooklyn,New York,,66.56
+Buffalo,New York,52.17,66.56
+Elmira,New York,,66.56
+Far Rockaway,New York,,66.56
+Flushing,New York,,66.56
+Glens Falls,New York,,66.56
+Hicksville,New York,,66.56
+Jamaica,New York,,66.56
+Jamestown,New York,,66.56
+Kingston,New York,,66.56
+Long Island City,New York,,66.56
+Monticello,New York,,66.56
+Mount Vernon,New York,,66.56
+New Rochelle,New York,,66.56
+New York,New York,110.37,66.56
+Niagara Falls,New York,52.17,66.56
+Plattsburgh,New York,,66.56
+Poughkeepsie,New York,,66.56
+Queens,New York,,66.56
+Riverhead,New York,,66.56
+Rochester,New York,45.54,66.56
+Schenectady,New York,58.17,66.56
+Staten Island,New York,,66.56
+Suffern,New York,,66.56
+Syracuse,New York,,66.56
+Utica,New York,,66.56
+Watertown,New York,,66.56
+White Plains,New York,,66.56
+Yonkers,New York,,66.56

@@ -1,0 +1,61 @@
+state,upgrade,type,cost_per_unit,energy_reduction_rate,saved_in_1_year,saved_in_2_years,saved_in_5_years,saved_in_10_years
+New York,Improved wall insulation,architectural,600,0.05,169.79,339.59,848.96,1697.93
+New York,Improved roof insulation,architectural,400,0.03,101.88,203.75,509.38,1018.76
+New York,High-performance windows,architectural,1500,0.06,203.75,407.50,1018.76,2037.51
+New York,High-efficiency HVAC,mechanical,2000,0.15,509.38,1018.76,2546.89,5093.79
+New York,High-efficiency LED lighting,mechanical,500,0.04,135.83,271.67,679.17,1358.34
+New York,Heat pump water heater,mechanical,1000,0.08,271.67,543.34,1358.34,2716.69
+New York,Compact building massing,architectural,0,0.06,203.75,407.50,1018.76,2037.51
+New York,Optimized building orientation,architectural,0,0.03,101.88,203.75,509.38,1018.76
+New York,Exterior shading,architectural,800,0.02,67.92,135.83,339.59,679.17
+New York,Optimized window-to-wall ratio,architectural,0,0.05,169.79,339.59,848.96,1697.93
+New York,Natural cross-ventilation,architectural,500,0.02,67.92,135.83,339.59,679.17
+New York,Optimized daylighting,architectural,300,0.03,101.88,203.75,509.38,1018.76
+New York,Reflective roofing,architectural,200,0.01,33.96,67.92,169.79,339.59
+New York,Reduced thermal bridging,architectural,700,0.05,169.79,339.59,848.96,1697.93
+New York,Improved airtightness,architectural,400,0.06,203.75,407.50,1018.76,2037.51
+Massachusetts,Improved wall insulation,architectural,600,0.05,250.20,500.39,1250.98,2501.95
+Massachusetts,Improved roof insulation,architectural,400,0.03,150.12,300.23,750.59,1501.17
+Massachusetts,High-performance windows,architectural,1500,0.06,300.23,600.47,1501.17,3002.34
+Massachusetts,High-efficiency HVAC,mechanical,2000,0.15,750.59,1501.17,3752.93,7505.86
+Massachusetts,High-efficiency LED lighting,mechanical,500,0.04,200.16,400.31,1000.78,2001.56
+Massachusetts,Heat pump water heater,mechanical,1000,0.08,400.31,800.63,2001.56,4003.13
+Massachusetts,Compact building massing,architectural,0,0.06,300.23,600.47,1501.17,3002.34
+Massachusetts,Optimized building orientation,architectural,0,0.03,150.12,300.23,750.59,1501.17
+Massachusetts,Exterior shading,architectural,800,0.02,100.08,200.16,500.39,1000.78
+Massachusetts,Optimized window-to-wall ratio,architectural,0,0.05,250.20,500.39,1250.98,2501.95
+Massachusetts,Natural cross-ventilation,architectural,500,0.02,100.08,200.16,500.39,1000.78
+Massachusetts,Optimized daylighting,architectural,300,0.03,150.12,300.23,750.59,1501.17
+Massachusetts,Reflective roofing,architectural,200,0.01,50.04,100.08,250.20,500.39
+Massachusetts,Reduced thermal bridging,architectural,700,0.05,250.20,500.39,1250.98,2501.95
+Massachusetts,Improved airtightness,architectural,400,0.06,300.23,600.47,1501.17,3002.34
+Florida,Improved wall insulation,architectural,600,0.05,91.31,182.63,456.57,913.15
+Florida,Improved roof insulation,architectural,400,0.03,54.79,109.58,273.94,547.89
+Florida,High-performance windows,architectural,1500,0.06,109.58,219.16,547.89,1095.78
+Florida,High-efficiency HVAC,mechanical,2000,0.15,273.94,547.89,1369.72,2739.45
+Florida,High-efficiency LED lighting,mechanical,500,0.04,73.05,146.10,365.26,730.52
+Florida,Heat pump water heater,mechanical,1000,0.08,146.10,292.21,730.52,1461.04
+Florida,Compact building massing,architectural,0,0.03,54.79,109.58,273.94,547.89
+Florida,Optimized building orientation,architectural,0,0.04,73.05,146.10,365.26,730.52
+Florida,Exterior shading,architectural,800,0.07,127.84,255.68,639.20,1278.41
+Florida,Optimized window-to-wall ratio,architectural,0,0.05,91.31,182.63,456.57,913.15
+Florida,Natural cross-ventilation,architectural,500,0.02,36.53,73.05,182.63,365.26
+Florida,Optimized daylighting,architectural,300,0.03,54.79,109.58,273.94,547.89
+Florida,Reflective roofing,architectural,200,0.04,73.05,146.10,365.26,730.52
+Florida,Reduced thermal bridging,architectural,700,0.02,36.53,73.05,182.63,365.26
+Florida,Improved airtightness,architectural,400,0.04,73.05,146.10,365.26,730.52
+California,Improved wall insulation,architectural,600,0.05,183.91,367.82,919.55,1839.10
+California,Improved roof insulation,architectural,400,0.03,110.35,220.69,551.73,1103.46
+California,High-performance windows,architectural,1500,0.06,220.69,441.38,1103.46,2206.92
+California,High-efficiency HVAC,mechanical,2000,0.15,551.73,1103.46,2758.65,5517.29
+California,High-efficiency LED lighting,mechanical,500,0.04,147.13,294.26,735.64,1471.28
+California,Heat pump water heater,mechanical,1000,0.08,294.26,588.51,1471.28,2942.56
+California,Compact building massing,architectural,0,0.03,110.35,220.69,551.73,1103.46
+California,Optimized building orientation,architectural,0,0.03,110.35,220.69,551.73,1103.46
+California,Exterior shading,architectural,800,0.05,183.91,367.82,919.55,1839.10
+California,Optimized window-to-wall ratio,architectural,0,0.04,147.13,294.26,735.64,1471.28
+California,Natural cross-ventilation,architectural,500,0.05,183.91,367.82,919.55,1839.10
+California,Optimized daylighting,architectural,300,0.03,110.35,220.69,551.73,1103.46
+California,Reflective roofing,architectural,200,0.03,110.35,220.69,551.73,1103.46
+California,Reduced thermal bridging,architectural,700,0.02,73.56,147.13,367.82,735.64
+California,Improved airtightness,architectural,400,0.03,110.35,220.69,551.73,1103.46

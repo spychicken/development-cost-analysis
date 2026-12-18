@@ -1,0 +1,13 @@
+state, building_type, site_eui, unit
+New York, Low-rise,55.6, kBtu/sqft
+New York, Mid-rise,56.3, kBtu/sqft
+New York, High-rise,61.9, kBtu/sqft
+Massachusetts, Low-rise,66.6, kBtu/sqft
+Massachusetts, Mid-rise,59.7, kBtu/sqft
+Massachusetts, High-rise,70.7, kBtu/sqft
+Florida, Low-rise,56.5, kBtu/sqft
+Florida, Mid-rise,44.4, kBtu/sqft
+Florida, High-rise,42.9, kBtu/sqft
+California, Low-rise,46.3, kBtu/sqft
+California, Mid-rise,37.3, kBtu/sqft
+California, High-rise,41.9, kBtu/sqft

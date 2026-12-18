@@ -1,0 +1,295 @@
+City,State,building_type,cost_per_sf
+Alhambra,California,Low-rise,208.75
+Alhambra,California,Mid-rise,214.35
+Alhambra,California,High-rise,248.7
+Anaheim,California,Low-rise,219.25
+Anaheim,California,Mid-rise,216.16
+Anaheim,California,High-rise,250.21
+Bakersfield,California,Low-rise,212.86
+Bakersfield,California,Mid-rise,209.86
+Bakersfield,California,High-rise,243.39
+Berkeley,California,Low-rise,244.19
+Berkeley,California,Mid-rise,240.06
+Berkeley,California,High-rise,279.16
+Eureka,California,Low-rise,226.69
+Eureka,California,Mid-rise,223.17
+Eureka,California,High-rise,259.52
+Fresno,California,Low-rise,220.82
+Fresno,California,Mid-rise,217.72
+Fresno,California,High-rise,252.79
+Inglewood,California,Low-rise,215.12
+Inglewood,California,Mid-rise,212.26
+Inglewood,California,High-rise,245.36
+Long Beach,California,Low-rise,216.89
+Long Beach,California,Mid-rise,213.81
+Long Beach,California,High-rise,248.16
+Los Angeles,California,Low-rise,223.39
+Los Angeles,California,Mid-rise,220.34
+Los Angeles,California,High-rise,254.38
+Marysville,California,Low-rise,224.43
+Marysville,California,Mid-rise,220.94
+Marysville,California,High-rise,258.15
+Modesto,California,Low-rise,222.4
+Modesto,California,Mid-rise,219.1
+Modesto,California,High-rise,254.96
+Mojave,California,Low-rise,210.25
+Mojave,California,Mid-rise,207.31
+Mojave,California,High-rise,240.33
+Oakland,California,Low-rise,244.9
+Oakland,California,Mid-rise,240.79
+Oakland,California,High-rise,279.44
+Oxnard,California,Low-rise,217.16
+Oxnard,California,Mid-rise,213.96
+Oxnard,California,High-rise,248.92
+Palm Springs,California,Low-rise,214.92
+Palm Springs,California,Mid-rise,211.96
+Palm Springs,California,High-rise,245.5
+Palo Alto,California,Low-rise,239.87
+Palo Alto,California,Mid-rise,236.11
+Palo Alto,California,High-rise,273.26
+Pasadena,California,Low-rise,215.1
+Pasadena,California,Mid-rise,212.15
+Pasadena,California,High-rise,245.73
+Redding,California,Low-rise,231.96
+Redding,California,Mid-rise,227.98
+Redding,California,High-rise,267.26
+Richmond,California,Low-rise,238.84
+Richmond,California,Mid-rise,234.85
+Richmond,California,High-rise,273.62
+Riverside,California,Low-rise,218.93
+Riverside,California,Mid-rise,215.82
+Riverside,California,High-rise,250.36
+Sacramento,California,Low-rise,227.16
+Sacramento,California,Mid-rise,223.8
+Sacramento,California,High-rise,259.13
+Salinas,California,Low-rise,227.19
+Salinas,California,Mid-rise,223.64
+Salinas,California,High-rise,259.94
+San Bernardino,California,Low-rise,215.48
+San Bernardino,California,Mid-rise,212.72
+San Bernardino,California,High-rise,243.99
+San Diego,California,Low-rise,214.83
+San Diego,California,Mid-rise,212.02
+San Diego,California,High-rise,245.96
+San Francisco,California,Low-rise,257.12
+San Francisco,California,Mid-rise,252.53
+San Francisco,California,High-rise,293.36
+San Jose,California,Low-rise,245.66
+San Jose,California,Mid-rise,241.42
+San Jose,California,High-rise,280.67
+San Luis Obispo,California,Low-rise,215.03
+San Luis Obispo,California,Mid-rise,211.9
+San Luis Obispo,California,High-rise,247.86
+San Mateo,California,Low-rise,241.95
+San Mateo,California,Mid-rise,237.94
+San Mateo,California,High-rise,276.44
+San Rafael,California,Low-rise,246.9
+San Rafael,California,Mid-rise,242.51
+San Rafael,California,High-rise,282.46
+Santa Ana,California,Low-rise,213.87
+Santa Ana,California,Mid-rise,210.98
+Santa Ana,California,High-rise,244.19
+Santa Barbara,California,Low-rise,216.68
+Santa Barbara,California,Mid-rise,213.48
+Santa Barbara,California,High-rise,248.29
+Santa Cruz,California,Low-rise,232.7
+Santa Cruz,California,Mid-rise,228.83
+Santa Cruz,California,High-rise,267.69
+Santa Rosa,California,Low-rise,243.31
+Santa Rosa,California,Mid-rise,239.14
+Santa Rosa,California,High-rise,276.74
+Stockton,California,Low-rise,223.41
+Stockton,California,Mid-rise,220.11
+Stockton,California,High-rise,255.9
+Susanville,California,Low-rise,229.64
+Susanville,California,Mid-rise,225.57
+Susanville,California,High-rise,264.01
+Vallejo,California,Low-rise,234.88
+Vallejo,California,Mid-rise,231.26
+Vallejo,California,High-rise,267.95
+Van Nuys,California,Low-rise,217.79
+Van Nuys,California,Mid-rise,214.6
+Van Nuys,California,High-rise,249.32
+Daytona Beach,Florida,Low-rise,157.77
+Daytona Beach,Florida,Mid-rise,157.22
+Daytona Beach,Florida,High-rise,185.43
+Fort Lauderdale,Florida,Low-rise,154.19
+Fort Lauderdale,Florida,Mid-rise,153.88
+Fort Lauderdale,Florida,High-rise,181.53
+Fort Myers,Florida,Low-rise,152.51
+Fort Myers,Florida,Mid-rise,152.06
+Fort Myers,Florida,High-rise,180.22
+Gainesville,Florida,Low-rise,152.47
+Gainesville,Florida,Mid-rise,151.89
+Gainesville,Florida,High-rise,181.32
+Jacksonville,Florida,Low-rise,151.58
+Jacksonville,Florida,Mid-rise,151.25
+Jacksonville,Florida,High-rise,179.12
+Lakeland,Florida,Low-rise,155.31
+Lakeland,Florida,Mid-rise,154.71
+Lakeland,Florida,High-rise,183.65
+Melbourne,Florida,Low-rise,159.44
+Melbourne,Florida,Mid-rise,158.67
+Melbourne,Florida,High-rise,188.76
+Miami,Florida,Low-rise,152.4
+Miami,Florida,Mid-rise,152.22
+Miami,Florida,High-rise,179.87
+Orlando,Florida,Low-rise,155.45
+Orlando,Florida,Mid-rise,154.82
+Orlando,Florida,High-rise,184.74
+Panama City,Florida,Low-rise,153.13
+Panama City,Florida,Mid-rise,152.61
+Panama City,Florida,High-rise,181.4
+Pensacola,Florida,Low-rise,156.87
+Pensacola,Florida,Mid-rise,155.95
+Pensacola,Florida,High-rise,187.26
+Sarasota,Florida,Low-rise,157.3
+Sarasota,Florida,Mid-rise,156.68
+Sarasota,Florida,High-rise,186.57
+St. Petersburg,Florida,Low-rise,156.07
+St. Petersburg,Florida,Mid-rise,155.42
+St. Petersburg,Florida,High-rise,184.75
+Tallahassee,Florida,Low-rise,153.97
+Tallahassee,Florida,Mid-rise,153.57
+Tallahassee,Florida,High-rise,181.78
+Tampa,Florida,Low-rise,155.83
+Tampa,Florida,Mid-rise,155.28
+Tampa,Florida,High-rise,184.15
+West Palm Beach,Florida,Low-rise,150.63
+West Palm Beach,Florida,Mid-rise,150.47
+West Palm Beach,Florida,High-rise,177.69
+Boston,Massachusetts,Low-rise,229.52
+Boston,Massachusetts,Mid-rise,226.05
+Boston,Massachusetts,High-rise,261.7
+Brockton,Massachusetts,Low-rise,215
+Brockton,Massachusetts,Mid-rise,212.02
+Brockton,Massachusetts,High-rise,245.96
+Buzzards Bay,Massachusetts,Low-rise,208.06
+Buzzards Bay,Massachusetts,Mid-rise,205.42
+Buzzards Bay,Massachusetts,High-rise,236.8
+Fitchburg,Massachusetts,Low-rise,210.95
+Fitchburg,Massachusetts,Mid-rise,208.17
+Fitchburg,Massachusetts,High-rise,240
+Framingham,Massachusetts,Low-rise,216.05
+Framingham,Massachusetts,Mid-rise,213.11
+Framingham,Massachusetts,High-rise,245.52
+Greenfield,Massachusetts,Low-rise,199.13
+Greenfield,Massachusetts,Mid-rise,196.87
+Greenfield,Massachusetts,High-rise,228.11
+Hyannis,Massachusetts,Low-rise,210.11
+Hyannis,Massachusetts,Mid-rise,207.37
+Hyannis,Massachusetts,High-rise,239.58
+Lawrence,Massachusetts,Low-rise,220.41
+Lawrence,Massachusetts,Mid-rise,217.21
+Lawrence,Massachusetts,High-rise,251.74
+Lowell,Massachusetts,Low-rise,218.84
+Lowell,Massachusetts,Mid-rise,215.88
+Lowell,Massachusetts,High-rise,249.47
+New Bedford,Massachusetts,Low-rise,212.35
+New Bedford,Massachusetts,Mid-rise,209.61
+New Bedford,Massachusetts,High-rise,242.15
+Pittsfield,Massachusetts,Low-rise,197.78
+Pittsfield,Massachusetts,Mid-rise,195.58
+Pittsfield,Massachusetts,High-rise,227.75
+Springfield,Massachusetts,Low-rise,200.83
+Springfield,Massachusetts,Mid-rise,198.49
+Springfield,Massachusetts,High-rise,230.85
+Worcester,Massachusetts,Low-rise,213.72
+Worcester,Massachusetts,Mid-rise,210.8
+Worcester,Massachusetts,High-rise,244.21
+Albany,New York,Low-rise,199.95
+Albany,New York,Mid-rise,197.76
+Albany,New York,High-rise,228.72
+Binghamton,New York,Low-rise,191.67
+Binghamton,New York,Mid-rise,189.7
+Binghamton,New York,High-rise,222.15
+Bronx,New York,Low-rise,264.85
+Bronx,New York,Mid-rise,260.16
+Bronx,New York,High-rise,297.87
+Brooklyn,New York,Low-rise,267.12
+Brooklyn,New York,Mid-rise,261.97
+Brooklyn,New York,High-rise,302.62
+Buffalo,New York,Low-rise,206.4
+Buffalo,New York,Mid-rise,203.57
+Buffalo,New York,High-rise,238.94
+Elmira,New York,Low-rise,192.66
+Elmira,New York,Mid-rise,190.77
+Elmira,New York,High-rise,222.76
+Far Rockaway,New York,Low-rise,269.29
+Far Rockaway,New York,Mid-rise,263.85
+Far Rockaway,New York,High-rise,305.8
+Flushing,New York,Low-rise,269.16
+Flushing,New York,Mid-rise,263.73
+Flushing,New York,High-rise,305.74
+Glens Falls,New York,Low-rise,190.66
+Glens Falls,New York,Mid-rise,188.79
+Glens Falls,New York,High-rise,218.4
+Hicksville,New York,Low-rise,252.03
+Hicksville,New York,Mid-rise,247.34
+Hicksville,New York,High-rise,285.03
+Jamaica,New York,Low-rise,268.14
+Jamaica,New York,Mid-rise,262.83
+Jamaica,New York,High-rise,303.76
+Jamestown,New York,Low-rise,183.42
+Jamestown,New York,Mid-rise,181.59
+Jamestown,New York,High-rise,213.58
+Kingston,New York,Low-rise,222.97
+Kingston,New York,Mid-rise,219.05
+Kingston,New York,High-rise,254.91
+Long Island City,New York,Low-rise,269.23
+Long Island City,New York,Mid-rise,263.91
+Long Island City,New York,High-rise,305.27
+Monticello,New York,Low-rise,220.7
+Monticello,New York,Mid-rise,216.91
+Monticello,New York,High-rise,251.98
+Mount Vernon,New York,Low-rise,235.3
+Mount Vernon,New York,Mid-rise,231.53
+Mount Vernon,New York,High-rise,267.14
+New Rochelle,New York,Low-rise,235.7
+New Rochelle,New York,Mid-rise,231.92
+New Rochelle,New York,High-rise,267.57
+New York,New York,Low-rise,273.77
+New York,New York,Mid-rise,268.53
+New York,New York,High-rise,309.19
+Niagara Falls,New York,Low-rise,203.28
+Niagara Falls,New York,Mid-rise,200.41
+Niagara Falls,New York,High-rise,234.91
+Plattsburgh,New York,Low-rise,189.69
+Plattsburgh,New York,Mid-rise,187.46
+Plattsburgh,New York,High-rise,218.86
+Poughkeepsie,New York,Low-rise,234.73
+Poughkeepsie,New York,Mid-rise,230.34
+Poughkeepsie,New York,High-rise,267.83
+Queens,New York,Low-rise,267.9
+Queens,New York,Mid-rise,262.72
+Queens,New York,High-rise,302.93
+Riverhead,New York,Low-rise,252.68
+Riverhead,New York,Mid-rise,247.93
+Riverhead,New York,High-rise,285.91
+Rochester,New York,Low-rise,194.75
+Rochester,New York,Mid-rise,192.72
+Rochester,New York,High-rise,225.51
+Schenectady,New York,Low-rise,200.18
+Schenectady,New York,Mid-rise,197.9
+Schenectady,New York,High-rise,230.12
+Staten Island,New York,Low-rise,264.41
+Staten Island,New York,Mid-rise,259.49
+Staten Island,New York,High-rise,298.35
+Suffern,New York,Low-rise,226.47
+Suffern,New York,Mid-rise,222.8
+Suffern,New York,High-rise,258.07
+Syracuse,New York,Low-rise,191.27
+Syracuse,New York,Mid-rise,189.3
+Syracuse,New York,High-rise,221.5
+Utica,New York,Low-rise,189.31
+Utica,New York,Mid-rise,187.63
+Utica,New York,High-rise,218.55
+Watertown,New York,Low-rise,190.86
+Watertown,New York,Mid-rise,188.9
+Watertown,New York,High-rise,221.65
+White Plains,New York,Low-rise,235.52
+White Plains,New York,Mid-rise,231.94
+White Plains,New York,High-rise,266.46
+Yonkers,New York,Low-rise,243.97
+Yonkers,New York,Mid-rise,240.18
+Yonkers,New York,High-rise,277.2

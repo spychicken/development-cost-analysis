@@ -1,0 +1,7 @@
+category,min_rate,default_rate,max_rate,adjustable
+Architecture and Engineering,0.04,0.05,0.06,True
+Permits and Approvals,0.02,0.02,0.02,False
+Legal and Consulting,0.005,0.01,0.015,True
+Environmental Assessments,0.015,0.015,0.015,False
+Construction Management,0.02,0.03,0.04,True
+Development Administration,0.03,0.04,0.05,True

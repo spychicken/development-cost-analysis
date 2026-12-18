@@ -1,0 +1,2 @@
+category,min_rate,default_rate,max_rate,adjustable
+Property Management,0.03,0.04,0.05,True

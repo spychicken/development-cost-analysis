@@ -1,0 +1,1395 @@
+Kyle Espinosa
+Professor Junho Chun
+ARC 500 - Programming with Python
+December 11, 2026
+
+AI USED: ChatGPT (6.2) (HIGH)
+
+--------------------------------------------------------------------------------------------------
+PROMPT 1:
+Attached files:
+	Capability 1 flow chart
+	Capability 2 flow chart
+	Capability 3 flow chart
+	baseline_energy_consumption.csv
+	city_locations.csv
+	environmental_strategies.csv
+	insurance_cost.csv
+	maintenance_cost.csv
+ 	management_cost.csv
+	property_tax.csv
+	regional_construction_cost.csv
+	soft_costs.csv
+Using the following the data sets and flow charts, can you write a copy and pastable python script?
+
+RESPONSE 1:
+
+I’ve written the Python program around your three flowcharts and the nine CSV files you uploaded. The program runs all three capabilities consecutively, so the results from Capability 1 feed into Capability 2, and both are used to generate recommendations in Capability 3.
+
+I also accounted for the inconsistent capitalization and spaces in some of your CSV column names, as well as the numbered filenames such as `regional_construction_costs(4).csv`. You should not need to manually edit your datasets to run the program.
+
+## **1. What the program does**
+
+**Capability 1 — Calculate development costs**
+
+User inputs
+
+- Location
+- Building type
+- Number of units
+- Average unit size
+- Building efficiency
+- Land acquisition cost
+
+Results
+
+- Gross floor area
+- Construction rate
+- Hard costs
+- Soft costs
+- Land costs
+- Total development cost
+
+**Capability 2 — Evaluate feasibility**
+
+User inputs
+
+- Development budget
+- Desired rent
+- Desired cash surplus
+- Vacancy rate
+- Financing and funding
+- Environmental goals
+- Selected upgrades
+
+Results
+
+- Recurring expenses
+- Monthly installments
+- Rental revenue
+- Monthly cash flow
+- Minimum required rent
+- Energy reduction
+- Financial feasibility
+
+**Capability 3 — Recommend alternatives**
+
+Variables tested
+
+- Building size
+- Building efficiency
+- Building type
+- Alternative locations
+- Financing alternatives
+- Environmental strategies
+
+Results
+
+- Nearby construction markets
+- Recommended development
+- Recommended upgrades
+- Revised required rent
+- Potential cost savings
+- Original vs. optimized project
+
+## **2. Download the complete Python script**
+
+**housing_feasibility.py**
+
+Complete Python script with all three capabilities, comments and input prompts.
+
+Download Python script⁠
+
+**ARC 500 — Complete Draft Project**
+
+Python script and all nine CSV datasets with standardized filenames.
+
+Download complete project ZIP⁠
+
+I recommend downloading the ZIP file because everything is already organized for you.
+
+## **3. How to run the script**
+
+Extract the ZIP file. Your project folder will contain:
+
+**ARC 500 Final Project**
+
+&#x20;housing_feasibility.py
+
+regional_construction_costs.csv
+
+property_tax.csv
+
+city_locations.csv
+
+soft_costs.csv
+
+insurance_costs.csv
+
+maintenance_cost.csv
+
+management_cost.csv
+
+baseline_energy_consumption.csv
+
+environmental_strategies.csv
+
+&#x20;README.txt
+
+### **Option A — Jupyter Notebook**
+
+Create a new notebook inside the extracted folder.
+
+Run the following in your first cell if you don't already have the libraries installed:
+
+```
+%pip install pandas numpy
+```
+
+Then run this in your second cell:
+
+```
+%run housing_feasibility.py
+```
+
+The program will automatically begin asking you questions.
+
+Alternatively, open `housing_feasibility.py`, select all the code, copy it and paste it directly into a Jupyter Notebook cell.
+
+### **Option B — VS Code**
+
+Open the project folder in VS Code, open the Python script and press **Run Python File**.
+
+You can also run it from the terminal:
+
+```
+python housing_feasibility.py
+```
+
+## **4. Example scenario**
+
+I tested the program using your actual uploaded CSV files. I suggest using this scenario because it demonstrates how Capability 3 can improve a project that initially fails to meet its environmental goals.
+
+### **Capability 1 inputs**
+
+| User input             | Example    |
+| ---------------------- | ---------- |
+| State                  | Florida    |
+| City                   | Orlando    |
+| Building type          | Mid-rise   |
+| Number of units        | 100        |
+| Average apartment size | 800 SF     |
+| Building efficiency    | 80%        |
+| Land acquisition cost  | $2,000,000 |
+
+### **Capability 1 results**
+
+Total baseline development cost
+
+# **$20,036,530**
+
+77.3%
+
+Hard construction costs
+
+**$15,482,000**
+
+Soft costs
+
+**$2,554,530**
+
+Land acquisition
+
+**$2,000,000**
+
+Gross floor area
+
+# **100,000 SF**
+
+Construction market rate
+
+# **$154.82/SF**
+
+### **Capability 2 inputs**
+
+| User input                         | Example              |
+| ---------------------------------- | -------------------- |
+| Maximum budget                     | $25,000,000          |
+| Estimated completed property value | $20,000,000          |
+| Desired monthly rent per unit      | $1,600               |
+| Desired monthly cash surplus       | $0                   |
+| Vacancy rate                       | 5%                   |
+| Primary goal                       | Financial            |
+| Target energy reduction            | 20%                  |
+| Selected environmental strategy    | High-efficiency HVAC |
+| Owner-paid electricity percentage  | 20%                  |
+| Loan percentage                    | 70%                  |
+| Interest rate                      | 6%                   |
+| Loan duration                      | 30 years             |
+| Personal equity                    | $8,000,000           |
+| Investor equity                    | $0                   |
+| Grants and subsidies               | $0                   |
+| Other operating expenses           | $0 (draft only)      |
+
+### **Capability 2 results**
+
+Revised development cost
+
+# **$20.27M**
+
+Budget surplus
+
+# **$4.73M**
+
+Minimum required rent
+
+# **$1,494.52**
+
+Monthly cash flow
+
+# **$9,619.54**
+
+**Monthly expenses**
+
+Loan installments
+
+$85,068.25
+
+Property taxes
+
+$30,150.00
+
+Insurance
+
+$9,519.00
+
+Maintenance
+
+$9,166.67
+
+Management
+
+$6,080.00
+
+Owner-paid utilities
+
+$2,396.54
+
+Monthly rental revenue
+
+**$152,000.00**
+
+Monthly recurring expenses
+
+**$142,380.46**
+
+Financial feasibility
+
+&#x20;Passed
+
+Environmental feasibility
+
+&#x20;Failed
+
+Energy reduction achieved
+
+**15% / 20%**
+
+The development is financially feasible under the entered assumptions, but it fails to meet the user's environmental goal.
+
+This is where Capability 3 becomes useful.
+
+### **Capability 3 results**
+
+For this test, I allowed the program to change building efficiency and environmental strategies, while keeping the location, unit count, apartment size, building type and financing terms unchanged.
+
+The program screened environmental strategy combinations and evaluated 119 candidate scenarios, of which 108 satisfied the entered constraints.
+
+The recommended scenario was:
+
+| Metric                    | Original   | Recommended |
+| ------------------------- | ---------- | ----------- |
+| Apartment units           | 100        | 100         |
+| Average apartment size    | 800 SF     | 800 SF      |
+| Building efficiency       | 80%        | 85%         |
+| Gross floor area          | 100,000 SF | 94,118 SF   |
+| Development cost          | $20.27M    | $19.08M     |
+| Minimum required rent     | $1,494.52  | $1,436.53   |
+| Monthly cash flow         | $9,619.54  | $14,908.11  |
+| EUI reduction             | 15.0%      | 20.9%       |
+| Financial feasibility     | Passed     | Passed      |
+| Environmental feasibility | Failed     | Passed      |
+
+### **Original vs. recommended development**
+
+**Development costs**
+
+Original
+
+$20.27M
+
+Recommended
+
+$19.08M
+
+**Minimum required monthly rent**
+
+Original
+
+$1494.52
+
+Recommended
+
+$1436.53
+
+**Annual energy consumption**
+
+Original
+
+3,774,000 kBtu
+
+Recommended
+
+3,304,721 kBtu
+
+Development cost savings
+
+# **$1.19M**
+
+Monthly required rent reduction
+
+# **$57.99**
+
+The program recommended the following environmental strategies instead of the originally selected HVAC upgrade:
+
+- Compact building massing
+- Optimized building orientation
+- Optimized window-to-wall ratio
+- Optimized daylighting
+- Reflective roofing
+- Improved airtightness
+
+This is a particularly good example because the program recommends architectural design solutions rather than exclusively relying on mechanical systems.
+
+## **5. How the script is organized**
+
+I separated the script into functions so that you can easily modify individual capabilities later.
+
+| Function                                   | Purpose                                                 |
+| ------------------------------------------ | ------------------------------------------------------- |
+| `load_data()`                              | Load all nine CSV files                                 |
+| `select_location()`                        | Determine development market                            |
+| `capability_1()`                           | Calculate baseline development costs                    |
+| `capability_2` evaluation via `evaluate()` | Calculate financial and environmental feasibility       |
+| `payment_factor()`                         | Calculate amortized loan payments                       |
+| `distance_miles()`                         | Calculate geographic distances                          |
+| `nearby_markets()`                         | Find nearby construction markets                        |
+| `efficient_packages()`                     | Generate and screen environmental strategy combinations |
+| `capability_3()`                           | Test and rank alternative developments                  |
+| `main()`                                   | Run the entire interactive program                      |
+
+Capability 3 reuses the calculations from the previous capabilities rather than introducing a separate set of formulas.
+
+## **6. Limitations**
+
+I made several simplifications to get the draft functioning with your available datasets.
+
+| Component                      | Current limitation                                                      |
+| ------------------------------ | ----------------------------------------------------------------------- |
+| Full address and ZIP code      | Optional Geoapify API geocoding; manual city selection also works       |
+| Exact property taxes           | Requires manual entry; otherwise uses regional benchmarks               |
+| Electricity prices             | Provisional assumptions                                                 |
+| Environmental upgrades         | Provisional costs and energy reduction rates                            |
+| Combined environmental savings | Multiplicative approximation, not an energy simulation                  |
+| Energy consumption             | Assumes an all-electric building                                        |
+| Alternative locations          | Requires user-entered land acquisition costs                            |
+| Other operating expenses       | User input, defaulting to zero                                          |
+| Financing                      | Simplified amortizing loan model; excludes construction-period interest |
+| Architectural recommendations  | Requires actual design, site and building code validation               |
+
+The script recalculates energy savings dynamically using the actual building size rather than relying on the fixed long-term savings columns in your environmental strategies CSV.
+
+I successfully tested an end-to-end run of all three capabilities with your uploaded datasets using manual city selection. Live address geocoding was not tested because it requires your API key.
+
+------------------------------------------------------------------------------------------------
+PROMPT 2:
+
+Attached files:
+	Capability 1 flow chart
+	Capability 2 flow chart
+	Capability 3 flow chart
+	baseline_energy_consumption.csv
+	city_locations.csv
+	environmental_strategies.csv
+	insurance_cost.csv
+	maintenance_cost.csv
+ 	management_cost.csv
+	property_tax.csv
+	regional_construction_cost.csv
+	soft_costs.csv
+	Chapters 11-13.pdf
+	Chapters_13-15_Visualization.pdf
+	Chapters_17-18_Geospatial_Data.pdf
+	Chapters 1-10.pdf
+	housing_feasibility.py (From Prompt 1)
+
+Attached are the following: the PDF files are readings from this semester's course. The CSV files are the data sets needed for this program to work. The png files are capability flow charts. 
+
+For this assignment, I want you to write a python script that can calculate the cost of a commercial multifamily apartment complex, is able to evaluate the given goals of the development with the cost restrictions, and recommends the best (or an alternative) strategy for the project with the given cost restrictions. My main goal of this project is for all three capabilities working together perfectly.
+
+For capability 1, it is simply a building cost calculator. It only calculates the total cost of the building, as well as the costs divided (hard costs, soft costs, land costs). This sets the precedence for the rest of the project, as it is important for the utilization of future capabilities. Make sure to follow the flow chart. Capability 1 needs to be able to ask the user to input the following: the size of the building (acreage, building efficiency, building type, and number of units), location (city, state), and the land acquisition cost. The building type will be determined by how tall the building is: low-rise is 1-3 stories, mid-rise is 4-8 stories, high-rise is 8+ stories. It needs to output 4 total data points: Hard costs, Soft costs, Land costs, and Total Development costs (sum of the 3 previous costs). Output a bar chart and a pie chart that is divided between costs. For this capability, use the following csv files: city_locations.csv, baseline_energy_consumption.csv, property_tax.csv, soft_costs.csv, insurance_costs.csv, regional_construction_costs.csv. 
+
+For capability 2, use capability 1 on top of user input data. Make sure to follow the flow chart. The goal of capability 2 is to start analyzing the building's monthly expenses, revenue, project goals, etc. In this capability, the program asks the user to choose environmental upgrades to the building. It also asks about other desired goals, like how much rent the they want, their desired monthly cash surplus, etc. For financing, the program will ask the user to enter if they have any loans, and if they have any funding for this project. Overall, the capability should be able to use the inputs placed by the user and calculate a revised cost, a monthly cost, how much money the user is saving from the given cost saving inputs, etc. Use the necessary data to make this possible. The ouput should also print out charts that compare the savings and costs.
+
+For capability 3, it takes the results of both capability 1 and 2, and recommends the best strategy to achieve their current goals. The user will be allowed to test different parameters, and they will be able to choose different conditions: like building size and location. This capability needs to recommend cheaper alternatives, like if nearby cities are cheaper to create, operative, etc. The output should have the necessary charts that compares the cost saving alternatives to the current costs and calculations.
+
+For the program, it should have a nice interactable interface. Another thing is the sources. They don't have the tags in the actual files. For example, soft_costs(2).csv is just soft_costs.csv.
+
+RESPONSE 2:
+
+I created a new version of your Python program that connects all three capabilities and runs through an **interactive web dashboard**, rather than requiring the user to enter everything through the Python console.
+
+The dashboard uses dropdown menus, sliders, numerical input fields, selectable environmental strategies, interactive Plotly charts and comparison tables. Changing an input in Capability 1 automatically updates the calculations in Capability 2.
+
+# **1. Download the program**
+
+**ARC 500 — Interactive Development Feasibility Program**
+
+Complete Python program, nine CSV datasets, installation requirements and instructions.
+
+Download the complete project (.zip)⁠
+
+**housing_dashboard.py**
+
+Complete, editable and copyable Python source code.
+
+Download Python script only⁠
+
+**Program instructions**\
+Download README⁠
+
+I recommend downloading the ZIP file since it contains your latest datasets with their original filenames, without the numbered tags.
+
+# **2. How to run the program**
+
+### **Step 1 — Extract the ZIP file**
+
+Your folder should look like this:
+
+**ARC500_dashboard**
+
+&#x20;**housing_dashboard.py**
+
+baseline_energy_consumption.csv
+
+city_locations.csv
+
+environmental_strategies.csv
+
+insurance_costs.csv
+
+maintenance_cost.csv
+
+management_cost.csv
+
+property_tax.csv
+
+regional_construction_costs.csv
+
+soft_costs.csv
+
+&#x20;requirements.txt
+
+&#x20;README.txt
+
+### **Step 2 — Install the necessary modules**
+
+Open the extracted folder in Windows File Explorer. Click the address bar, type `cmd` and press Enter.
+
+Copy and paste the following command:
+
+```
+python -m pip install streamlit pandas numpy plotly
+```
+
+You only need to install these once.
+
+### **Step 3 — Run the program**
+
+Copy and paste:
+
+```
+python -m streamlit run housing_dashboard.py
+```
+
+The dashboard should open in your browser. If it does not, open the local URL printed in your terminal.
+
+I used Streamlit to create the interface. It runs locally on your computer, and you do not need an API key.
+
+**Do not use the regular Spyder Run button to launch this version.** Use the command above.
+
+# **3. How the program works**
+
+**Nine CSV databases**
+
+Load, clean, merge and retrieve data
+
+## **Capability 1 — Calculate**
+
+Establish baseline development costs
+
+Building size + location + land acquisition
+
+Hard costs + soft costs + land costs
+
+## **Capability 2 — Evaluate**
+
+Financial and environmental feasibility
+
+Capability 1 results + goals + financing + environmental strategies
+
+Revised costs + revenue + recurring expenses + energy savings
+
+## **Capability 3 — Recommend**
+
+Test alternative development scenarios
+
+Capability 1 and 2 results + permitted changes
+
+Recalculate, compare, filter and rank alternative scenarios
+
+**Recommended development strategy**
+
+Original vs. alternative project comparison
+
+Capability 3 repeatedly calls the functions from Capabilities 1 and 2. This is important because all alternative scenarios are evaluated using the same calculations as the original development.
+
+# **4. Capability 1 — Development cost calculator**
+
+### **User inputs**
+
+| Input                            | Interface                  |
+| -------------------------------- | -------------------------- |
+| State                            | Dropdown                   |
+| City                             | Dropdown filtered by state |
+| Site acreage                     | Numerical input            |
+| Number of stories                | Numerical input            |
+| Number of apartment units        | Numerical input            |
+| Average apartment square footage | Numerical input            |
+| Building efficiency              | Slider                     |
+| Land acquisition cost            | Numerical input            |
+| Maximum assumed site coverage    | Slider                     |
+
+The program automatically determines the building type:
+
+| Building type | Number of stories |
+| ------------- | ----------------- |
+| Low-rise      | 1–3               |
+| Mid-rise      | 4–7               |
+| High-rise     | 8+                |
+
+Your original definitions overlapped at eight stories, so I assigned eight stories to high-rise.
+
+The program calculates gross floor area using the following formula:
+
+\\[ GFA=\frac{N\times A}{E} \\]
+
+It also calculates the estimated building footprint using gross floor area and the number of stories. This allows it to check whether the proposed development fits within the assumed site coverage limit.
+
+### **Example of Capability 1**
+
+The following calculator demonstrates the same baseline formulas used in the program.
+
+## **01 — Baseline development calculator**
+
+Example: Orlando, Florida · Mid-rise
+
+Number of units
+
+**100**
+
+Average apartment size
+
+**800 SF**
+
+Building efficiency
+
+**80%**
+
+Construction cost ($/SF)
+
+Land acquisition ($)
+
+Gross building area: 100,000 SF
+
+Hard costs
+
+# **$15,482,000**
+
+Soft costs
+
+# **$2,554,530**
+
+Land costs
+
+# **$2,000,000**
+
+Total development costs
+
+# **$20,036,530**
+
+Development cost comparison
+
+Percentage of total cost
+
+Hard costs
+
+77.3%
+
+Soft costs
+
+12.7%
+
+Land costs
+
+10.0%
+
+Capability 1 also retrieves property tax, insurance and baseline Site EUI data in preparation for Capability 2. These are not added to the initial development cost.
+
+# **5. Capability 2 — Project evaluation**
+
+Capability 2 automatically uses the building information and calculated development costs from Capability 1.
+
+### **User inputs**
+
+| Category            | Inputs                                                 |
+| ------------------- | ------------------------------------------------------ |
+| Financial goals     | Desired rent, desired monthly cash surplus             |
+| Environmental goals | Target energy reduction, selected strategies           |
+| Budget              | Maximum development budget                             |
+| Vacancy             | Expected vacancy percentage                            |
+| Loans               | Yes or no, loan percentage, interest rate, duration    |
+| Funding             | Personal equity, investor equity, grants and subsidies |
+| Property value      | Estimated completed market value                       |
+| Property taxes      | Optional known annual tax expense                      |
+| Utilities           | Owner-paid electricity percentage                      |
+| Additional expenses | Other utilities, reserves and operating expenses       |
+
+All 15 environmental strategies from your database are available for selection, including architectural and mechanical strategies.
+
+### **Program calculations**
+
+| Calculation                 | Method                                                   |
+| --------------------------- | -------------------------------------------------------- |
+| Environmental upgrade costs | Cost per unit × number of units                          |
+| Revised hard costs          | Original hard costs + upgrade costs                      |
+| Revised soft costs          | Revised hard costs × soft cost percentage                |
+| Property taxes              | Completed property value × effective tax rate            |
+| Insurance                   | Regional monthly insurance cost × units                  |
+| Maintenance                 | Annual maintenance per unit × units ÷ 12                 |
+| Management                  | Collected rental revenue × management rate               |
+| Utilities                   | Energy consumption × electricity rate × owner-paid share |
+| Loan installments           | Amortized monthly loan payment                           |
+| Monthly revenue             | Units × rent × occupancy rate                            |
+| Monthly cash flow           | Collected revenue − recurring expenses                   |
+| Funding gap                 | Revised development cost − available funding             |
+
+The program also calculates the minimum required monthly rent while accounting for management fees and vacancy.
+
+### **Example Capability 2 results**
+
+I tested the program using the following scenario:
+
+| Parameter               | Input                |
+| ----------------------- | -------------------- |
+| Location                | Orlando, Florida     |
+| Units                   | 100                  |
+| Stories                 | 5                    |
+| Gross floor area        | 100,000 SF           |
+| Land acquisition        | $2,000,000           |
+| Maximum budget          | $25,000,000          |
+| Desired rent            | $1,600/month         |
+| Vacancy                 | 5%                   |
+| Loan percentage         | 70%                  |
+| Interest rate           | 6%                   |
+| Loan duration           | 30 years             |
+| Personal equity         | $8,000,000           |
+| Environmental upgrade   | High-efficiency HVAC |
+| Target energy reduction | 20%                  |
+
+The program calculated:
+
+Revised development cost
+
+# **$20.27M**
+
+Budget surplus
+
+# **$4.73M**
+
+Minimum required monthly rent
+
+# **$1,494.52**
+
+Monthly cash flow
+
+# **$9,619.54**
+
+**Monthly expense breakdown**
+
+Loan installments
+
+$85,068.25
+
+Property taxes
+
+$30,150.00
+
+Insurance
+
+$9,519.00
+
+Maintenance
+
+$9,166.67
+
+Management
+
+$6,080.00
+
+Owner-paid electricity
+
+$2,396.54
+
+Monthly revenue
+
+**$152,000.00**
+
+Monthly cash outflows
+
+**$142,380.46**
+
+Financial feasibility
+
+&#x20;Passed
+
+Environmental feasibility
+
+&#x20;Failed
+
+Energy reduction achieved
+
+**15% / 20%**
+
+Although the project satisfies the financial restrictions, it does not satisfy the environmental goal.
+
+### **Environmental savings charts**
+
+The program also calculates cumulative savings over 1, 2, 5 and 10 years.
+
+For the HVAC upgrade in this particular scenario:
+
+Whole-building electricity savingsDeveloper electricity savingsAdditional hard and soft costs
+
+$0$70K$140K$210K$280K012510
+
+This distinguishes the savings experienced by the entire building from the savings actually received by the developer, which is important when tenants pay their own electricity bills.
+
+# **6. Capability 3 — Recommended development strategy**
+
+This is the optimization portion of the program.
+
+The user can decide which parameters they are willing to change. Parameters that are not selected remain constant throughout the analysis.
+
+| Adjustable parameter      | Example alternative                   |
+| ------------------------- | ------------------------------------- |
+| Number of apartment units | 100 → 90                              |
+| Average apartment size    | 800 SF → 750 SF                       |
+| Building efficiency       | 80% → 85%                             |
+| Building height           | 5 stories → 3 stories                 |
+| Location                  | Orlando → nearby market               |
+| Financing percentage      | 70% → 60%                             |
+| Interest rate             | 6% → 5.5%                             |
+| Loan duration             | 30 → 35 years                         |
+| Environmental strategies  | Mechanical → architectural strategies |
+
+### **Nearby construction market analysis**
+
+The program uses your `city_locations.csv` to calculate geographic distances between the original development location and the other construction markets.
+
+The user can choose a search radius of up to 500 miles.
+
+For every supported market within the selected radius, the program compares construction costs per square foot, potential construction savings, property taxes, insurance, maintenance and estimated monthly operating costs.
+
+The dashboard includes an interactive geographic coordinate plot and cost comparison charts.
+
+If the user wants to fully evaluate an alternative site, they must enter its estimated land acquisition cost, acreage and completed property value. This avoids incorrectly assuming that land costs are identical in different cities.
+
+### **Optimization process**
+
+**Generate permitted alternatives**
+
+Building size, location, financing and upgrades
+
+**Recalculate Capabilities 1 and 2**
+
+Apply identical formulas to each scenario
+
+**Test constraints**
+
+- Within the development budget?
+- Sufficient funding?
+- Meets the desired rent and cash surplus?
+- Meets the environmental goal?
+- Passes the assumed footprint restriction?
+
+Feasible scenarios
+
+Rank according to financial or environmental priority.
+
+Infeasible scenarios
+
+Identify the closest alternative if none satisfy every constraint.
+
+**Output recommended strategy**
+
+Comparison tables, charts and downloadable scenario results
+
+If the user chooses financial sustainability as their primary objective, the program prioritizes the lowest required rent among feasible scenarios.
+
+If the user chooses environmental sustainability, it prioritizes the highest estimated EUI reduction among feasible scenarios.
+
+# **7. Actual results from testing all three capabilities**
+
+I tested the Orlando development above while permitting changes to building efficiency and environmental strategies.
+
+Scenarios evaluated
+
+# **119**
+
+Feasible scenarios
+
+# **108**
+
+Infeasible scenarios
+
+# **11**
+
+The program recommended the following alternative.
+
+| Metric                    | Original    | Recommended     |
+| ------------------------- | ----------- | --------------- |
+| Location                  | Orlando     | Orlando         |
+| Units                     | 100         | 100             |
+| Stories                   | 5           | 5               |
+| Average unit size         | 800 SF      | 800 SF          |
+| Building efficiency       | 80%         | **85%**         |
+| Gross floor area          | 100,000 SF  | 94,118 SF       |
+| Development cost          | $20,269,530 | **$19,080,408** |
+| Minimum required rent     | $1,494.52   | **$1,436.53**   |
+| Monthly cash flow         | $9,619.54   | **$14,908.11**  |
+| EUI reduction             | 15%         | **20.92%**      |
+| Financial feasibility     | Pass        | Pass            |
+| Environmental feasibility | Fail        | **Pass**        |
+
+## **Original vs. recommended development**
+
+**Total development cost**
+
+Original
+
+$20.27M
+
+Recommended
+
+$19.08M
+
+**Required monthly rent**
+
+Original
+
+$1494.52
+
+Recommended
+
+$1436.53
+
+**Monthly cash flow**
+
+Original
+
+$9,619.54
+
+Recommended
+
+$14,908.11
+
+**Annual energy consumption**
+
+Original
+
+3.77M kBtu
+
+Recommended
+
+3.30M kBtu
+
+Development cost savings
+
+# **$1.19M**
+
+Required rent reduction
+
+# **$57.99/mo**
+
+Increased monthly cash flow
+
+# **$5,288.57**
+
+Total energy reduction vs. original
+
+# **12.43%**
+
+### **Recommended architectural strategies**
+
+Interestingly, under the provisional assumptions, the program replaced the original HVAC upgrade with the following architectural design strategies:
+
+- Compact building massing
+- Optimized building orientation
+- Optimized window-to-wall ratio
+- Optimized daylighting
+- Reflective roofing
+- Improved airtightness
+
+This result is particularly relevant to your architecture project because it demonstrates how architectural design decisions could improve both affordability and environmental performance.
+
+The numerical result is illustrative, however, and depends heavily on the assumed costs and savings of these strategies.
+
+# **8. How the program relates to your course readings**
+
+I incorporated programming methods from your professor's textbook wherever practical.
+
+| Course material | Application in the program                                                       |
+| --------------- | -------------------------------------------------------------------------------- |
+| Chapters 1–10   | Variables, dictionaries, conditional statements, loops, functions and file paths |
+| Chapter 11      | NumPy arrays and vectorized calculations                                         |
+| Chapter 12      | Pandas DataFrames, CSV imports, filtering, merging and sorting                   |
+| Chapter 13      | Bar charts, cost distributions and parameter comparisons                         |
+| Chapter 15      | Interactive Plotly charts                                                        |
+| Chapters 17–18  | Geographic coordinates and spatial analysis concepts                             |
+
+Chapter 11 specifically discusses using arrays for design-related calculations, including heat loss through building envelopes. I applied a similar vectorized approach to testing combinations of environmental strategies.&#x20;
+
+Chapters 11-13.pdf
+
+
+
+Your visualization reading also discusses comparing design parameters and using Plotly to produce interactive graphics.&#x20;
+
+Chapters_13-15_Visualization(2).pdf
+
+
+
+For geographic analysis, I used the longitude and latitude values from your database with the Haversine distance formula, rather than incorrectly treating geographic degrees as linear distances. This follows the spatial measurement principles discussed in Chapter 17.&#x20;
+
+Chapters_17-18_Geospatial_Data(2).pdf
+
+
+
+Streamlit is the additional library I introduced to provide the graphical user interface.
+
+# **9. Structure of the Python script**
+
+I separated the script into clearly labeled sections so that you can modify individual components.
+
+| Function               | Purpose                                                     |
+| ---------------------- | ----------------------------------------------------------- |
+| `load_data()`          | Imports and merges all nine CSV files                       |
+| `building_type()`      | Determines typology from number of stories                  |
+| `capability_1()`       | Calculates baseline development costs                       |
+| `payment_factor()`     | Calculates monthly loan payment factor                      |
+| `package_from_names()` | Calculates combined environmental upgrade costs and savings |
+| `capability_2()`       | Evaluates financial and environmental feasibility           |
+| `distance_miles()`     | Calculates geographic distances                             |
+| `nearby_markets()`     | Finds nearby construction markets                           |
+| `efficient_packages()` | Screens environmental strategy combinations                 |
+| `rank_key()`           | Determines scenario rankings                                |
+| `capability_3()`       | Generates and evaluates alternatives                        |
+| `cost_charts()`        | Creates baseline bar and pie charts                         |
+| `expense_chart()`      | Creates recurring expense charts                            |
+| `savings_chart()`      | Creates long-term savings charts                            |
+| `compare_chart()`      | Compares original and alternative scenarios                 |
+| `dashboard()`          | Creates the interactive user interface                      |
+
+# **10. Testing and remaining limitations**
+
+I successfully tested the calculation engine using your actual datasets.
+
+All nine CSV files loaded
+
+All 98 locations included
+
+All 294 construction-market records tested
+
+Baseline development cost calculations
+
+Financial feasibility calculations
+
+Environmental strategy calculations
+
+Zero-interest and no-loan calculations
+
+Nearby construction market calculations
+
+Alternative scenario optimization
+
+Plotly chart generation
+
+Handling scenarios where no alternative is feasible
+
+Live Streamlit interface — not tested in this environment
+
+The calculation engine and chart creation passed testing, but I could not launch the live Streamlit interface because the library was unavailable in my execution environment.
+
+Other limitations include provisional electricity prices, assumed environmental upgrade costs, simplified energy savings calculations, and the absence of detailed zoning and building-code analysis. The site coverage limit defaults to an adjustable 65%, and other recurring expenses default to zero until the user supplies them.
+
+**For your draft presentation, I recommend using the Orlando scenario.** The default inputs are already configured for it. Select High-efficiency HVAC in Capability 2, open Capability 3 and click **Run alternative scenario search**.
+
+This demonstrates the entire research objective: calculating the initial cost of a development, evaluating whether it meets the developer's goals, and recommending architectural and financial changes to improve its feasibility.
+
+------------------------------------------------------------------------------------------------------------------
+PROMPT 3:
+If my professor downloads my file, how can I make sure the files can run right away?
+
+RESPONSE 3:
+
+The easiest way is to give your professor a **single ZIP file with an automatic launcher**. This eliminates the need for your professor to manually navigate to the correct directory, install each library individually or type commands into a terminal.
+
+I've modified your project package to include this functionality without changing your Python calculations or datasets.
+
+## **1. Download the submission-ready version**
+
+**ARC500_ready_to_submit.zip**
+
+Complete program, datasets, automatic launchers and instructions
+
+Download submission-ready project⁠
+
+## **2. What your professor needs to do**
+
+Assuming your professor uses Windows:
+
+1. Download the ZIP file.
+2. Right-click and select **Extract All**.
+3. Open the extracted folder.
+4. Double-click `START_WINDOWS.bat`.
+5. The dashboard should open in their browser after setup.
+
+The launcher automatically handles the installation of required libraries, locates the Python script and starts the Streamlit server.
+
+Your professor must already have a compatible version of Python installed and internet access for the first-time setup.
+
+## **3. Your new project folder**
+
+&#x20;**ARC500_dashboard**
+
+&#x20;**START_WINDOWS.bat**&#x20;
+
+Launcher
+
+
+
+&#x20;START_MAC.command
+
+&#x20;START_HERE.txt
+
+&#x20;housing_dashboard.py
+
+baseline_energy_consumption.csv
+
+city_locations.csv
+
+environmental_strategies.csv
+
+insurance_costs.csv
+
+maintenance_cost.csv
+
+management_cost.csv
+
+property_tax.csv
+
+regional_construction_costs.csv
+
+soft_costs.csv
+
+&#x20;requirements.txt
+
+&#x20;README.txt
+
+| File                   | Purpose                                           |
+| ---------------------- | ------------------------------------------------- |
+| `START_WINDOWS.bat`    | Automatically launches the program on Windows     |
+| `START_MAC.command`    | Launches the program on macOS through Terminal    |
+| `START_HERE.txt`       | Quick-start instructions                          |
+| `housing_dashboard.py` | Your complete Python source code                  |
+| `requirements.txt`     | Lists the required Python libraries               |
+| `README.txt`           | Explains the program, methodology and assumptions |
+| Nine CSV files         | Your research databases                           |
+
+## **4. Instructions to include with your submission**
+
+You can include this message when submitting your assignment.
+
+**ARC 500 — Multifamily Development Feasibility Program**
+
+To run the program:
+
+1. Download and extract the attached ZIP file.
+2. Open the extracted folder.
+3. Double-click `START_WINDOWS.bat` if using Windows. For macOS, follow the instructions in `START_HERE.txt`.
+4. The program will automatically install the required Python libraries and launch an interactive dashboard in your browser.
+
+Python must be installed on your computer, and an internet connection is required for the initial setup.
+
+The program includes all three proposed capabilities, the Python source code, nine research datasets, and documentation explaining the calculations and assumptions.
+
+The environmental upgrade costs and energy reduction percentages are provisional assumptions for this draft and will be refined for the final submission.
+
+## **5. Test it before submitting**
+
+**Submission checklist**
+
+0/8 completed
+
+Download the new ZIP file
+
+Extract it into a completely different folder
+
+Double-click START_WINDOWS.bat
+
+Confirm the dashboard opens
+
+Test Capability 1
+
+Test Capability 2
+
+Test Capability 3
+
+Submit the original ZIP file
+
+I verified the ZIP contents and Python syntax, but I cannot test the Windows launcher directly in my environment. Make sure you test it on your computer before submitting.
+
+**Submit the entire ZIP file, not just the Python script.** Your professor will need all nine CSV databases for the program to function.
+
+------------------------------------------------------------------------------------------------------------------
+PROMPT 4:
+I want you to make the following changes to the code:
+
+
+
+- Make it have a white theme. I like the red accents, so keep that.
+- For Capability 3, have it print / ouput a financial feasibility model that outlines all the costs and expenses like a real development. It should look like something that came out of an excel sheet.
+
+RESPONSE 4:
+I've updated your existing program with both requested changes while preserving all three capabilities, the original calculations, and your nine CSV datasets.
+1. Download the updated program
+ARC500_white_theme_proforma.zip
+Complete updated dashboard, datasets, launchers and theme settings.Download updated project⁠
+
+
+You can also download the updated Python script⁠ separately, but I recommend downloading the entire ZIP because it includes the new theme configuration.
+2. New white and red theme
+I've changed the dashboard's visual appearance to use a cleaner, professional financial analysis style.
+Multifamily Development | Feasibility Lab
+ARC 500 · Calculate → Evaluate → Recommend01 Development costs
+
+02 Feasibility
+
+03 Alternatives
+
+
+Recommended development
+Total development cost$19,080,408
+↓ $1,189,122
+
+Required monthly rent$1,436.53
+↓ $57.99
+
+
+
+Original
+
+Recommended
+
+
+Illustrative preview of the updated visual style, not a screenshot of the running application.The new theme includes white backgrounds, light gray input fields, red buttons and accents, red and neutral-colored charts, and green and red indicators for feasibility results.
+3. Capability 3 — Financial feasibility model
+I've added a new section called Financial Feasibility Model | Development Pro Forma.
+
+It automatically generates a detailed spreadsheet-style financial model after the user runs Capability 3. It compares the original development with the recommended alternative, including the difference between the two.
+Financial model structure
+Section	Included information
+01 — Project assumptions	Location, building area, units, efficiency, construction rates and underwriting assumptions
+02 — Development budget	Hard costs, individual soft costs, environmental upgrades and land acquisition
+03 — Capital stack	Loans, personal equity, investor equity, subsidies and funding shortfalls
+04 — Monthly operating pro forma	Monthly revenue, vacancy losses, operating expenses and debt service
+05 — Annual operating pro forma	Annual revenue, operating expenses, NOI and cash flow
+06 — Feasibility indicators	Required rent, DSCR, capitalization rate, yield on cost and feasibility tests
+07 — Environmental investments	Upgrade costs, energy consumption, payback periods and long-term savings
+
+Example of the spreadsheet layout
+MULTIFAMILY DEVELOPMENT PRO FORMA
+Orlando, Florida | 100 residential unitsDescription	Original	Recommended
+01 — PROJECT ASSUMPTIONS
+Number of units	100	100
+Building efficiency	80%	85%
+Gross floor area	100,000 SF	94,118 SF
+02 — DEVELOPMENT COSTS
+Total hard costs	$15,682,000	$14,661,294
+Total soft costs	$2,587,530	$2,419,114
+Land acquisition	$2,000,000	$2,000,000
+TOTAL DEVELOPMENT COST	$20,269,530	$19,080,408
+03 — SOURCES OF FUNDING
+Loan principal	$14,188,671	$13,356,285
+Personal equity	$8,000,000	$8,000,000
+Investor equity	$0	$0
+Grants / subsidies	$0	$0
+04 — FINANCIAL PERFORMANCE
+Monthly rental revenue	$152,000	$152,000
+Monthly cash outflows	$142,380	$137,092
+MONTHLY CASH FLOW	$9,619.54	$14,908.11
+Annual cash flow	$115,434.48	$178,897.32
+Required monthly rent	$1,494.52	$1,436.53
+05 — PROJECT FEASIBILITY
+Financial feasibility	PASS	PASS
+Environmental feasibility	FAIL	PASS
+Overall feasibility	FAIL	PASS
+
+
+Condensed example. The actual financial model includes seven sections, individual expense categories, calculation descriptions and a variance column.The full model generated during my test contained 127 financial and development line items.
+4. Additional financial metrics
+To make the output more representative of a professional real estate development pro forma, I also included the following calculations.
+Metric	Calculation
+Gross potential income	Units × monthly rent
+Effective gross income (EGI)	Potential income − vacancy losses
+Net operating income (NOI)	EGI − modeled operating expenses
+Debt service coverage ratio (DSCR)	NOI ÷ debt service
+Capitalization rate	Annual NOI ÷ completed property value
+Yield on cost	Annual NOI ÷ development cost
+Development cost per unit	Total development cost ÷ units
+Operating expense ratio	Operating expenses ÷ EGI
+Break-even rent	Required rent with zero cash surplus
+Required rent	Required rent including desired cash surplus
+Simple payback period	Environmental investment ÷ annual owner savings
+
+These additional indicators are informational and do not change your existing feasibility criteria.
+5. Export to Excel
+At the bottom of the financial feasibility model, I added a download button:
+Download financial feasibility model (Excel-compatible CSV)
+financial_feasibility_model.csv
+
+
+This allows your professor to download the complete financial model and open it in Microsoft Excel. The CSV contains numerical results rather than live Excel formulas; the formatted spreadsheet-style model appears directly in the dashboard.
+6. How to run the updated program
+1. Download and extract the new ZIP file.
+2. Double-click START_WINDOWS.bat.
+3. Complete Capabilities 1 and 2 as usual.
+4. Go to Capability 3 and run the alternative scenario search.
+5. Scroll down to the new financial feasibility model.
+No additional Python libraries are required beyond the ones used in the previous version.
+7. Testing
+I tested the updated calculation and reporting functions with your existing datasets. The tests confirmed that development costs, funding totals, monthly expenses, annual expenses, NOI, cash flow and required rent reconcile with the existing scenario calculations.
+
+I also tested the report with no-loan and financially infeasible scenarios.
+
+The live Streamlit interface could not be tested in my environment, so you should still launch it on your computer before submitting.
+
+The financial model is a stabilized preliminary development pro forma rather than a complete investment underwriting model. Construction-period interest, lease-up, income taxes, exit valuations and investor distributions are not modeled separately.
+
+All nine datasets and your existing optimization logic remain unchanged.
+
+------------------------------------------------------------------------------------------------------------------
+PROMPT 5:
+Can you make the program export the financial feasibility model as a pdf? The export should fit a single page. If not, it should seamless flow into the next pages. It needs to retain readability, and keep its color scheme
+
+RESPONSE 5:
+I've updated your program to include a PDF export button for the financial feasibility model in Capability 3, while preserving the existing white-and-red color scheme.
+1. Download the updated program
+Complete updated program
+Includes Python script, nine datasets, launchers and PDF export functionality.Download updated project ZIP⁠
+
+
+
+Updated Python script
+Download housing_dashboard.py⁠
+
+
+
+Example exported financial feasibility model
+Generated using the 120-unit Bronx development scenario we discussed.View example PDF⁠
+
+
+2. PDF formatting
+The exported PDF retains the professional spreadsheet appearance of your existing financial feasibility model.
+Formatting element	Specification
+Paper size	US Letter (8.5 × 11 inches)
+Orientation	Landscape
+Background	White
+Section headers	Dark red with white text
+Column headers	Charcoal with white text
+Subtotals	Light gray
+Major financial totals	Light red with bold text
+Feasibility indicators	Green for PASS, red for FAIL
+Body font	Helvetica, 9.2 pt
+Gridlines	Light gray
+Negative values	Accounting-style parentheses
+Page numbers	Automatically generated
+
+3. Automatic pagination
+The program measures the height of each table row to determine how much information can fit on a page.
+
+If the report exceeds one page, it automatically:
+- Continues the table onto the next page.
+- Repeats all five column headings.
+- Repeats the current section heading with a continuation label.
+- Keeps section headings together with their corresponding data.
+- Maintains consistent column widths, margins, colors and font sizes.
+The Bronx example generated a six-page report containing all 134 model rows. I prioritized readability over forcing the entire financial model onto one page.
+4. How to export the PDF
+After running the alternative scenario search in Capability 3, scroll down to the financial feasibility model. You will now have two download options.
+Financial feasibility model | Development pro forma
+Original vs. recommended scenario02 | DEVELOPMENT BUDGET — USES OF FUNDS
+
+Line item	Original	Alternative
+Hard costs	$30,510,462	$28,870,120
+Soft costs	$5,034,226	$4,763,570
+Land acquisition	$1,500,000	$1,500,000
+TOTAL DEVELOPMENT COST	$37,044,688	$35,133,690
+
+Download financial model (CSV)
+
+
+
+Download financial model (PDF)
+
+
+
+
+PDF: US Letter landscape · Automatic page breaks
+Illustrative preview of the updated dashboard interface.The PDF is generated directly from the calculated scenario results, rather than taking a screenshot of the dashboard. This means the text remains selectable and sharp when printed or enlarged.
+5. Installation requirements
+I added one additional Python library, reportlab, to generate the PDFs.
+
+If you download the complete ZIP file and use START_WINDOWS.bat, the launcher will automatically install it.
+
+If you are only replacing your existing Python script, install the library manually:
+py -m pip install reportlab
+
+
+6. Testing
+I successfully tested PDF generation for the Bronx development, a scenario containing all 15 environmental strategies, and an infeasible development without loan financing. I also inspected the rendered PDF for readability and pagination.
+
+The live Streamlit interface itself remains untested in my environment.
+
+All nine CSV datasets, financial calculations, optimization logic and existing charts remain unchanged. The PDF export is an additional reporting feature, so it will not affect your previous development results.
